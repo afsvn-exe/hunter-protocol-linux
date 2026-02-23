@@ -1,0 +1,32 @@
+# Build artifacts
+*.o
+*.d
+*.a
+*.so
+*.out
+*.exe
+
+# Directories
+build/
+bin/
+obj/
+
+# Debug
+*.dSYM/
+core
+vgcore.*
+
+# Editor
+*.swp
+*.swo
+*~
+.vimrc.local
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sanitizer logs
+*.log

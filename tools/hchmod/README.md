@@ -1,0 +1,3 @@
+-e # hchmod
+
+Implementation pending.

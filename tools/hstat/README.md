@@ -1,0 +1,3 @@
+-e # hstat
+
+Implementation pending.
